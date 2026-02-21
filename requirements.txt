@@ -1,5 +1,2 @@
-Streamlit
+streamlit
 requests
-json
-os
-dotenv
